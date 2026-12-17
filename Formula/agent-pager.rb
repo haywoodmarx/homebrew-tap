@@ -1,8 +1,8 @@
 class AgentPager < Formula
   desc "Durable local messaging between agent implementations"
   homepage "https://github.com/haywoodmarx/agent-pager"
-  url "https://registry.npmjs.org/@haywoodmarx/agent-pager/-/agent-pager-0.7.0.tgz"
-  sha256 "a26fd9a89d6052c9bce2de4820600a18cd52e69c8842afda51d9c4080ad7ecd4"
+  url "https://registry.npmjs.org/@haywoodmarx/agent-pager/-/agent-pager-0.8.0.tgz"
+  sha256 "36dd7e93c59a18f802a809a101caf21519e5df9402dce7f8dc2fa6cccf4b409e"
   license "MIT"
 
   depends_on "bun"
